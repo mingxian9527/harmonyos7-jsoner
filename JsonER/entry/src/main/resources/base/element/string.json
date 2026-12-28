@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "JSON 急诊室：HarmonyOS 7 三方库鸿蒙化示例"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "把 jsonrepair 封成 HAR，在端侧修复残缺 JSON"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "JSON 急诊室"
+    }
+  ]
+}

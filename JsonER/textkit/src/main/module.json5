@@ -1,0 +1,9 @@
+{
+  "module": {
+    "name": "textkit",
+    "type": "har",
+    "deviceTypes": [
+      "phone"
+    ]
+  }
+}

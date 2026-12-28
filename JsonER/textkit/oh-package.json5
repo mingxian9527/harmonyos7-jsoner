@@ -1,0 +1,9 @@
+{
+  "name": "textkit",
+  "version": "1.0.0",
+  "description": "jsonrepair 3.15.0 的 HarmonyOS HAR 封装，供 JSON 急诊室示例使用",
+  "main": "Index.ets",
+  "author": "mingxian9527",
+  "license": "ISC",
+  "dependencies": {}
+}

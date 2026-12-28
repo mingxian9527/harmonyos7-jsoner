@@ -1,0 +1,11 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "JSON 急诊室：HarmonyOS 7 三方库鸿蒙化示例",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "textkit": "file:../textkit"
+  }
+}
